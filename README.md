@@ -1,0 +1,1 @@
+-e "# SSD Memory Manager\n\nA simple SSD memory manager with wear leveling logic implemented in C.\n\n## Features\n- Dynamic wear leveling\n- LBA-to-PBA mapping\n- Block erase and page read/write\n\n## Usage\n1. Compile with `gcc ssd_manager.c -o ssd_manager`\n2. Run with `./ssd_manager`" 
